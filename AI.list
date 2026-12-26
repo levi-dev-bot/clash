@@ -2,7 +2,7 @@
 # 格式: Clash / mihomo classical(DOMAIN-SUFFIX / DOMAIN / DOMAIN-KEYWORD)
 # 数据源: ai-core.list(手工核心,保底) + VPSDance/ai-proxy-rules(global 境外聚合)
 #         + Repcz/Tool(AI) 补充;国内 AI 服务商由 exclude-cn.list 剔除
-# 生成: 2026-12-26  共 514 条(核心 171 / L1 新增 323 / L2 新增 20)
+# 生成: 2026-12-27  共 517 条(核心 171 / L1 新增 330 / L2 新增 16)
 # 由 scripts/merge-ai.py 每日 04:00 自动生成,勿手改本文件;补条目请改 ai-core.list
 #
 # 用法一(subconverter / Clash-LIAN.ini): ruleset=AI,<本文件URL>
@@ -304,13 +304,23 @@ DOMAIN-SUFFIX,genspark.ai
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN,labs.google
 DOMAIN-SUFFIX,flowmusic.app
@@ -495,18 +505,12 @@ DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site
 DOMAIN-SUFFIX,zed.dev
-DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
-DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
-DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,dreamgen.com
 DOMAIN-SUFFIX,mozilla.ai
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,undetectable.ai
 DOMAIN,ai.google.dev
-DOMAIN,aicode.googleapis.com
-DOMAIN,aida.googleapis.com
-DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,antigravity-unleash.goog
 DOMAIN,antigravity.google
 DOMAIN,api.github.com
@@ -519,7 +523,6 @@ DOMAIN,file.oaiusercontent.com
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN,jules.google.com
 DOMAIN,openrouter.ai
-DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,server.codeium.com
 DOMAIN,server.self-serve.windsurf.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
